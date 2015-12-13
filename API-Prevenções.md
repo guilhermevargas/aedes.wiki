@@ -1,4 +1,4 @@
-#### `GET /prevencoes/mes
+#### `GET /prevencoes/mes`
 
 Calcula e lista os percentuais de prevenções em nos meses do ano
 
@@ -15,7 +15,7 @@ Calcula e lista os percentuais de prevenções em nos meses do ano
 
 ***
 
-#### `GET /prevencoes/estado
+#### `GET /prevencoes/estado`
 
 Calcula e lista os percentuais de prevenções em nos meses do ano
 
