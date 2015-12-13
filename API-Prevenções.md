@@ -1,4 +1,4 @@
-#### `GET /prevencoes/sincronizar`
+#### `POST /prevencoes/sincronizar`
 
 Sincroniza as prevencoes efetuadas com o servidor
 
